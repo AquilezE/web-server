@@ -1,4 +1,0 @@
-/home/leo/DesoWeb/WebServer/build/CMakeFiles/dumbhttpserver.dir
-/home/leo/DesoWeb/WebServer/build/CMakeFiles/test_dumbhttpserver.dir
-/home/leo/DesoWeb/WebServer/build/CMakeFiles/edit_cache.dir
-/home/leo/DesoWeb/WebServer/build/CMakeFiles/rebuild_cache.dir
